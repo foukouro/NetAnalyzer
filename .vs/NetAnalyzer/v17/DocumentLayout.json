@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\frida\\Desktop\\NetAnalyzer-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF632BF0-AB1A-3285-62F8-031BD8E026E0}|NetAnalyzer.csproj|c:\\users\\frida\\desktop\\netanalyzer-main\\netanalyzer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DF632BF0-AB1A-3285-62F8-031BD8E026E0}|NetAnalyzer.csproj|solutionrelative:netanalyzer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NetAnalyzer",
+              "DocumentMoniker": "C:\\Users\\frida\\Desktop\\NetAnalyzer-main\\NetAnalyzer.csproj",
+              "RelativeDocumentMoniker": "NetAnalyzer.csproj",
+              "ToolTip": "C:\\Users\\frida\\Desktop\\NetAnalyzer-main\\NetAnalyzer.csproj",
+              "RelativeToolTip": "NetAnalyzer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T10:53:55.376Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
