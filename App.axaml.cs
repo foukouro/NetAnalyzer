@@ -9,6 +9,9 @@ public partial class App : Application
     public override void Initialize()
     {
         AvaloniaXamlLoader.Load(this);
+
+        // Фиксируем светлую тему в рантайме — не зависеть от системной настройки
+        RequestedThemeVariant = Avalonia.Styling.ThemeVariant.Light;
     }
 
     public override void OnFrameworkInitializationCompleted()

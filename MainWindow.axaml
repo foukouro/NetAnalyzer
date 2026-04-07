@@ -8,21 +8,22 @@
         x:Class="NetAnalyzer.MainWindow"
         Title="Анализатор сетевых подключений"
         Width="900" Height="600"
-        Opened="Window_Opened">
+        Opened="Window_Opened"
+        Background="{StaticResource BgBrush}">
 
-    <TabControl Margin="5">
+    <TabControl Margin="5" Background="Transparent">
         
         <!-- ВКЛАДКА 1: СЕТЕВЫЕ ИНТЕРФЕЙСЫ -->
         <TabItem Header="Сетевые интерфейсы">
             <Grid ColumnDefinitions="300, *">
                 <!-- Список интерфейсов слева -->
-                <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Margin="0,0,5,0">
+                <Border Grid.Column="0" BorderBrush="{StaticResource BorderAccent}" BorderThickness="1" Margin="0,0,5,0">
                     <ListBox x:Name="InterfacesList" SelectionChanged="Interface_SelectionChanged">
                         <ListBox.ItemTemplate>
-                            <DataTemplate>
+                            <DataTemplate>                  
                                 <StackPanel>
-                                    <TextBlock Text="{Binding Name}" FontWeight="Bold"/>
-                                    <TextBlock Text="{Binding Description}" FontSize="10" Foreground="Gray"/>
+                                    <TextBlock Text="{Binding Name}" FontWeight="Bold" Foreground="{StaticResource MutedTextBrush}"/>
+                                    <TextBlock Text="{Binding Description}" FontSize="10" Foreground="{StaticResource MutedTextBrush}"/>
                                 </StackPanel>
                             </DataTemplate>
                         </ListBox.ItemTemplate>
@@ -30,9 +31,9 @@
                 </Border>
 
                 <!-- Детали интерфейса справа -->
-                <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1" Padding="10">
+                <Border Grid.Column="1" BorderBrush="{StaticResource BorderAccent}" BorderThickness="1" Padding="10">
                     <StackPanel Spacing="10">
-                        <TextBlock Text="Детали интерфейса" FontSize="18" FontWeight="Bold"/>
+                        <TextBlock Text="Детали интерфейса" FontSize="18" FontWeight="Bold" Foreground="{StaticResource MutedTextBrush}"/>
                         
                         <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="150, *">
                             <TextBlock Grid.Row="0" Grid.Column="0" Text="ID/Имя:" FontWeight="Bold"/>
@@ -51,7 +52,7 @@
                             <TextBlock Grid.Row="4" Grid.Column="1" x:Name="TxtSpeed"/>
                         </Grid>
 
-                        <Separator Height="2" Background="LightGray"/>
+                        <Separator Height="2" Background="{StaticResource SeparatorBrush}"/>
                         <TextBlock Text="IP Конфигурация (IPv4):" FontWeight="Bold"/>
                         <TextBlock x:Name="TxtIpInfo" TextWrapping="Wrap"/>
                     </StackPanel>
@@ -65,16 +66,16 @@
                 
                 <!-- Поле ввода -->
                 <StackPanel Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" Spacing="10" Margin="0,0,0,10">
-                    <TextBlock Text="URL:" VerticalAlignment="Center"/>
+                    <TextBlock Text="URL:" VerticalAlignment="Center" Foreground="{StaticResource MutedTextBrush}"/>
                     <TextBox x:Name="UrlInput" Width="400" Watermark="https://google.com/search?q=test"/>
                     <Button Content="Анализировать" Click="Analyze_Click"/>
                 </StackPanel>
 
                 <!-- Результаты анализа (Слева) -->
-                <Border Grid.Row="1" Grid.Column="0" Grid.RowSpan="2" BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,5,0">
+                <Border Grid.Row="1" Grid.Column="0" Grid.RowSpan="2" BorderBrush="{StaticResource BorderAccent}" BorderThickness="1" Padding="10" Margin="0,0,5,0">
                     <ScrollViewer>
                         <StackPanel Spacing="5">
-                            <TextBlock Text="Компоненты URL" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+                            <TextBlock Text="Компоненты URL" FontSize="16" FontWeight="Bold" Margin="0,0,0,10" Foreground="{StaticResource MutedTextBrush}"/>
                             
                             <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="120, *">
                                 <TextBlock Grid.Row="0" Grid.Column="0" Text="Схема (Протокол):" FontWeight="Bold" VerticalAlignment="Center"/>
@@ -96,14 +97,14 @@
                                 <TextBlock Grid.Row="5" Grid.Column="1" x:Name="ResFragment" Margin="5,5,0,0" TextWrapping="Wrap"/>
                             </Grid>
 
-                            <Separator Height="10" Background="Transparent"/>
+                            <Separator Height="10" Background="{StaticResource SeparatorBrush}"/>
                             
                             <TextBlock Text="Тип адреса:" FontWeight="Bold"/>
                             <TextBlock x:Name="TxtAddressType" Margin="0,0,0,10"/>
                             
                             <Separator Height="10" Background="Transparent"/>
                             
-                            <TextBlock Text="Сетевая диагностика" FontSize="16" FontWeight="Bold"/>
+                            <TextBlock Text="Сетевая диагностика" FontSize="16" FontWeight="Bold" Foreground="{StaticResource MutedTextBrush}"/>
                             <Button x:Name="BtnPing" Content="Проверить доступность (Ping) и DNS" Click="PingDns_Click" IsEnabled="False" Margin="0,5"/>
                             <TextBlock x:Name="TxtPingResult" TextWrapping="Wrap" Margin="0,5,0,0"/>
                         </StackPanel>
@@ -111,9 +112,9 @@
                 </Border>
 
                 <!-- История (Справа) -->
-                <Border Grid.Row="1" Grid.RowSpan="2" Grid.Column="1" BorderBrush="Gray" BorderThickness="1">
+                <Border Grid.Row="1" Grid.RowSpan="2" Grid.Column="1" BorderBrush="{StaticResource BorderAccent}" BorderThickness="1">
                     <DockPanel>
-                        <TextBlock Text="История проверок" DockPanel.Dock="Top" Margin="5" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="История проверок" DockPanel.Dock="Top" Margin="5" FontWeight="Bold" HorizontalAlignment="Center" Foreground="{StaticResource MutedTextBrush}"/>
                         <ListBox x:Name="HistoryList" SelectionChanged="History_SelectionChanged"/>
                     </DockPanel>
                 </Border>

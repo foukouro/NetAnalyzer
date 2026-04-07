@@ -1,10 +1,30 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="NetAnalyzer.App"
-             RequestedThemeVariant="Default">
-             <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
-
+             RequestedThemeVariant="Light">
     <Application.Styles>
+        <!-- Базовая тема (без Mode) -->
         <FluentTheme />
+
+        <!-- Стили приложения -->
+        <Style Selector="Button">
+            <Setter Property="Background" Value="{DynamicResource AccentBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource BorderAccent}"/>
+            <Setter Property="Padding" Value="6,4"/>
+        </Style>
+
+        <Style Selector="Border">
+            <Setter Property="CornerRadius" Value="4"/>
+        </Style>
     </Application.Styles>
+
+    <!-- Ресурсы кистей -->
+    <Application.Resources>
+        <SolidColorBrush x:Key="BgBrush" Color="#FFFDF0F7"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#FFFF83B8"/>
+        <SolidColorBrush x:Key="BorderAccent" Color="#FFFF5FA3"/>
+        <SolidColorBrush x:Key="MutedTextBrush" Color="#FF6B3750"/>
+        <SolidColorBrush x:Key="SeparatorBrush" Color="#FFFFC9DD"/>
+    </Application.Resources>
 </Application>
